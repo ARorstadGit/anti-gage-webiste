@@ -1,15 +1,15 @@
 img{
     height: 200px;
-}
-
-img{
-    height: 200px;
     background-color: blue;
     color: white;
 }
 
+h1 img {
+    width: 150px;
+    height: auto;
+}
+
 h1{
-    background-color: blue;
     color: white;
 }
 
