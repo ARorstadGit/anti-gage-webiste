@@ -2,6 +2,18 @@ img{
     height: 200px;
 }
 
-body{
-    background-color: light-grey;
+img{
+    height: 200px;
+    background-color: blue;
+    color: white;
+}
+
+h1{
+    background-color: blue;
+    color: white;
+}
+
+p{
+    background-color: blue;
+    color: white;
 }
